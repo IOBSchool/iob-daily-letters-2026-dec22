@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Daily Letters 2026-27｜毎日1通のメールレッスン｜Institut für Organic Business</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --point:#f26b3b;
+    --ink:#553727;
+    --bg:#f9f7ef;
+    --second:#0085c9;
+    --sub:#85634b;
+    --line:#e6ddc9;
+    --white:#fffdf8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Noto Sans JP",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.9;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 20px;}
+  h1,h2,h3,.mincho{font-family:"Zen Old Mincho",serif;}
+
+  /* ===== ヒーロー（写真＋グラデーション） ===== */
+  .hero{
+    position:relative;
+    min-height:78vh;
+    display:flex;
+    align-items:flex-end;
+    background-image:url("img/tour-toast.jpg");
+    background-size:cover;
+    background-position:58% center;
+    padding:60px 0 40px;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(to bottom,
+      rgba(28,16,9,.04) 0%,
+      rgba(28,16,9,.16) 22%,
+      rgba(28,16,9,.58) 44%,
+      rgba(28,16,9,.86) 66%,
+      rgba(28,16,9,.94) 100%);
+  }
+  .hero .wrap{position:relative;z-index:1;}
+  .hero .eyebrow{
+    color:#f2e4d6;font-size:13px;letter-spacing:.08em;margin-bottom:16px;
+    font-weight:500;text-shadow:0 1px 10px rgba(0,0,0,.9);
+  }
+  .hero h1{
+    font-size:29px;font-weight:700;line-height:1.55;margin-bottom:18px;color:#fff;
+    text-shadow:0 2px 18px rgba(0,0,0,.85),0 1px 4px rgba(0,0,0,.6);
+  }
+  .hero .lead{
+    font-size:15px;color:#f4e9dd;line-height:1.9;
+    text-shadow:0 1px 12px rgba(0,0,0,.85);
+  }
+  .hero .logo{display:block;margin-top:26px;width:170px;max-width:52%;height:auto;
+    filter:brightness(0) invert(1);opacity:.92;}
+  .hero-cap{
+    position:absolute;right:14px;bottom:10px;z-index:1;
+    font-size:10.5px;color:rgba(255,255,255,.68);letter-spacing:.02em;
+  }
+  .sp{display:none;}
+  @media(max-width:480px){
+    .sp{display:inline;}
+    .hero{min-height:86vh;background-position:52% 22%;padding-bottom:34px;}
+    .hero h1{font-size:26px;line-height:1.6;}
+    .hero .lead{font-size:14.5px;}
+    .hero .logo{width:150px;margin-top:22px;}
+    section{padding:32px 0;}
+  }
+
+  section{padding:38px 0;}
+  section.alt{background:var(--white);}
+  .sec-title{font-size:20px;font-weight:700;margin-bottom:20px;padding-left:14px;border-left:5px solid var(--point);}
+  .forwho-band{display:inline-block;background:var(--point);color:#fff;font-weight:700;font-size:15px;
+    padding:8px 18px;border-radius:999px;margin-bottom:14px;font-family:"Zen Old Mincho",serif;letter-spacing:.02em;}
+  .sec-eyebrow{font-size:12px;color:var(--second);font-weight:700;letter-spacing:.06em;margin-bottom:6px;}
+
+  p{margin-bottom:14px;}
+  p:last-child{margin-bottom:0;}
+
+  /* 蛍光マーカー風ハイライト（拾い読み用） */
+  .hl{background:linear-gradient(transparent 58%, #f7e0a0 58%);font-weight:700;padding:0 1px;}
+  .n-block .em{color:#ffd7a6;font-weight:700;}
+
+  .card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px 22px;margin-bottom:16px;}
+
+  /* 写真 */
+  .photo{margin:24px 0;}
+  .photo img{width:100%;height:auto;border-radius:14px;display:block;}
+  .photo .cap{font-size:12.5px;color:var(--sub);margin-top:9px;line-height:1.75;}
+
+  .check-list{list-style:none;}
+  .check-list li{padding:12px 0 12px 30px;position:relative;font-size:15px;border-bottom:1px dashed var(--line);line-height:1.8;}
+  .check-list li:last-child{border-bottom:none;}
+  .check-list li::before{content:"□";position:absolute;left:0;top:11px;color:var(--point);font-weight:700;font-size:17px;}
+
+  .future{list-style:none;}
+  .future li{padding:16px 0;border-bottom:1px dashed var(--line);display:flex;gap:14px;align-items:flex-start;}
+  .future li:last-child{border-bottom:none;}
+  .future li .when{flex:none;width:76px;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:15px;color:var(--point);padding-top:2px;}
+  .future li .what{flex:1;font-size:15px;line-height:1.8;}
+
+  .voice-card{background:var(--white);border:1px solid var(--line);border-left:5px solid var(--second);border-radius:0 12px 12px 0;padding:20px 20px;margin-bottom:16px;}
+  .voice-card .q{font-size:15px;line-height:1.85;margin-bottom:12px;}
+  .voice-card .who{font-size:13px;color:var(--sub);display:flex;align-items:center;gap:10px;}
+  .voice-card .who img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;}
+
+  .n-block{background:var(--ink);color:#f3e9dc;border-radius:14px;padding:26px 22px;text-align:center;}
+  .n-block .mark{font-size:18px;line-height:1.9;margin-bottom:14px;font-family:"Zen Old Mincho",serif;}
+  .n-block .small{font-size:14px;color:#d9c3ac;line-height:1.9;}
+
+  .u-block{background:#fbeee6;border-radius:12px;padding:20px 20px;margin-bottom:14px;}
+  .u-block .label{font-size:13px;font-weight:700;color:var(--point);margin-bottom:6px;}
+  .u-block p{font-size:15px;line-height:1.85;}
+
+  /* 動画 */
+  .video-box{margin:20px 0;}
+  .video-frame{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;}
+  .video-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;}
+  .video-cap{font-size:13px;color:var(--sub);margin-top:10px;line-height:1.8;}
+
+  /* 3ステップ */
+  .step{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px dashed var(--line);}
+  .step:last-child{border-bottom:none;}
+  .step .num{
+    flex:none;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:16px;
+  }
+  .step .body b{display:block;font-size:16px;margin-bottom:5px;font-family:"Zen Old Mincho",serif;}
+  .step .body span{font-size:14px;color:var(--sub);line-height:1.8;}
+
+  /* 3プランの積み上げ図 */
+  .tier-diagram{margin:22px 0 26px;}
+  .tier{border-radius:14px;padding:16px 18px;text-align:center;margin:0 auto;}
+  .tier .tname{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:16px;}
+  .tier .tprice{font-family:"Zen Old Mincho",serif;font-weight:900;font-size:21px;margin-top:2px;}
+  .tier .tfor{font-size:12px;margin-top:5px;line-height:1.6;}
+  .tier.t1{width:100%;background:var(--white);border:1px solid var(--line);}
+  .tier.t1 .tfor{color:var(--sub);}
+  .tier.t2{width:87%;background:var(--white);border:1.5px solid var(--point);}
+  .tier.t2 .tfor{color:var(--sub);}
+  .tier.t3{width:74%;background:var(--point);color:#fff;}
+  .tier.t3 .tfor{color:#fdeadf;}
+  .tier-add{text-align:center;font-size:12px;color:var(--sub);margin:8px 0;font-weight:700;}
+  .tier-add::before{content:"＋ ";color:var(--point);}
+
+  /* プラン */
+  .plans{display:flex;flex-direction:column;gap:16px;}
+  .plan{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;}
+  .plan.rec{border-color:var(--point);box-shadow:0 4px 18px rgba(242,107,59,.15);}
+  .plan .head{padding:16px 20px;background:var(--bg);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;}
+  .plan.rec .head{background:var(--point);color:#fff;}
+  .plan .head .name{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:19px;letter-spacing:.02em;}
+  .plan .head .tag{font-size:11px;background:var(--ink);color:#fff;padding:3px 9px;border-radius:20px;white-space:nowrap;}
+  .plan.rec .head .tag{background:#fff;color:var(--point);}
+  .plan .planimg img{width:100%;height:auto;display:block;}
+  .plan .body{padding:20px;}
+  .plan .forwho{font-size:14px;color:var(--second);font-weight:700;margin-bottom:12px;line-height:1.7;}
+  .plan ul{list-style:none;margin-bottom:16px;}
+  .plan ul li{padding:7px 0 7px 22px;position:relative;font-size:14px;}
+  .plan ul li::before{content:"・";position:absolute;left:0;color:var(--sub);}
+  .plan .desc{font-size:14px;color:var(--sub);line-height:1.85;margin-bottom:16px;}
+  .plan .price{text-align:center;padding-top:10px;border-top:1px dashed var(--line);}
+  .yen{font-size:max(11px,.62em);font-weight:500;color:var(--sub);white-space:nowrap;font-family:"Noto Sans JP",sans-serif;}
+  .plan .price .eur{font-family:"Zen Old Mincho",serif;font-weight:900;font-size:30px;color:var(--point);}
+  .plan .price .monthly{font-size:14px;font-weight:700;color:var(--ink);margin-top:2px;}
+  .plan .price .monthly-note{font-size:11px;color:var(--sub);margin-top:2px;}
+  .plan .price .per{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:15px;color:var(--sub);margin-left:3px;}
+  .plan .start{text-align:center;font-size:12px;color:var(--second);margin-top:8px;font-weight:700;}
+
+  /* カリキュラム */
+  .term{margin-bottom:26px;}
+  .term-head{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:15px;color:var(--point);
+    padding-bottom:6px;border-bottom:2px solid var(--line);margin-bottom:4px;}
+  .month{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-bottom:1px dashed var(--line);}
+  .month:last-child{border-bottom:none;}
+  .month .m{flex:none;width:52px;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:15px;color:var(--sub);padding-top:1px;}
+  .month .t{flex:1;}
+  .month .t b{display:block;font-size:16px;font-family:"Zen Old Mincho",serif;margin-bottom:3px;}
+  .month .t span{font-size:13.5px;color:var(--sub);line-height:1.75;}
+
+  /* 60分の流れ */
+  .flow{list-style:none;counter-reset:flow;}
+  .flow li{padding:14px 0 14px 44px;position:relative;border-bottom:1px dashed var(--line);font-size:15px;line-height:1.85;}
+  .flow li:last-child{border-bottom:none;}
+  .flow li::before{
+    counter-increment:flow;content:counter(flow);
+    position:absolute;left:0;top:13px;width:30px;height:30px;border-radius:50%;
+    background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;
+    font-family:"Zen Old Mincho",serif;font-size:14px;font-weight:700;
+  }
+
+  /* 実際の問い（試食） */
+  .taste{background:var(--white);border:2px dashed var(--point);border-radius:14px;padding:24px 22px;margin:20px 0;}
+  .taste .label{font-size:13px;font-weight:700;color:var(--point);margin-bottom:14px;}
+  .taste .q-item{padding:14px 0;border-bottom:1px dashed var(--line);}
+  .taste .q-item:last-child{border-bottom:none;padding-bottom:0;}
+  .taste .q-item .qt{font-family:"Zen Old Mincho",serif;font-size:16.5px;line-height:1.8;margin-bottom:6px;}
+  .taste .q-item .qs{font-size:13px;color:var(--sub);}
+
+  .quote-big{background:#fbeee6;border-radius:14px;padding:26px 22px;text-align:center;margin:22px 0;}
+  .quote-big .t{font-family:"Zen Old Mincho",serif;font-size:19px;line-height:1.75;color:var(--ink);}
+  .quote-big .s{font-size:13px;color:var(--sub);margin-top:10px;}
+
+  .pay-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .pay-table th,.pay-table td{text-align:left;padding:12px 6px;border-bottom:1px solid var(--line);vertical-align:top;}
+  .pay-table th{width:38%;color:var(--sub);font-weight:500;}
+  .pay-table td{font-weight:700;}
+
+  .faq{border-bottom:1px solid var(--line);padding:16px 0;}
+  .faq:last-child{border-bottom:none;}
+  .faq .q{font-weight:700;font-size:15px;margin-bottom:8px;display:flex;gap:8px;}
+  .faq .q .qm{color:var(--point);flex:none;}
+  .faq .a{font-size:14px;color:var(--sub);padding-left:24px;line-height:1.85;}
+
+  .callout{background:#eaf5fb;border-radius:12px;padding:18px 20px;font-size:14px;color:#1a5a78;line-height:1.85;}
+  .monitor-note{margin-top:16px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#fff;text-align:left;font-size:13.5px;line-height:1.85;}
+  .monitor-note .monitor-title{font-weight:700;margin-bottom:6px;}
+  .monitor-note p{margin:0 0 8px;}
+  .monitor-note p:last-child{margin-bottom:0;}
+  .monitor-line{font-size:13.5px;line-height:1.85;margin:0 0 16px;text-align:left;}
+
+  /* 軽い一歩の2つの入口 */
+  .try-list{display:flex;flex-direction:column;gap:12px;margin-top:18px;}
+  .try{
+    display:block;text-decoration:none;color:var(--ink);
+    background:var(--bg);border:1.5px solid var(--line);border-radius:14px;
+    padding:18px 18px;transition:border-color .15s ease,background .15s ease;
+  }
+  .try:hover{border-color:var(--point);background:#fbeee6;}
+  .try.main{border-color:var(--point);background:#fbeee6;}
+  .try .tlabel{font-size:11.5px;font-weight:700;color:var(--point);letter-spacing:.04em;margin-bottom:5px;}
+  .try .ttitle{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:17px;line-height:1.6;}
+  .try .tdesc{font-size:13.5px;color:var(--sub);line-height:1.8;margin-top:6px;}
+  .try .tgo{font-size:13.5px;color:var(--point);font-weight:700;margin-top:9px;}
+
+  /* 詳細ゾーンへの区切り */
+  .detail-divider{text-align:center;padding:30px 0 10px;}
+  .detail-divider span{
+    display:inline-block;background:var(--point);color:#fff;
+    font-size:13.5px;font-weight:700;letter-spacing:.03em;
+    padding:10px 22px;border-radius:999px;
+    box-shadow:0 6px 16px rgba(242,107,59,.28);
+  }
+
+  .deadline{background:var(--ink);color:#fff;border-radius:12px;padding:18px 20px;text-align:center;margin:20px 0;}
+  .deadline .d{font-family:"Zen Old Mincho",serif;font-size:18px;font-weight:700;}
+  .deadline .s{font-size:13px;color:#d9c3ac;margin-top:6px;}
+
+  .form-sec{background:var(--white);border-top:3px solid var(--point);}
+  form{margin-top:6px;}
+  .field{margin-bottom:20px;}
+  label{display:block;font-weight:700;font-size:15px;margin-bottom:8px;}
+  label .req{color:var(--point);font-size:12px;margin-left:6px;}
+  label .opt{color:var(--sub);font-size:12px;margin-left:6px;font-weight:400;}
+  input[type=text],input[type=email],input[type=tel],select,textarea{
+    width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font-size:16px;
+    font-family:inherit;background:#fff;color:var(--ink);
+  }
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--point);}
+  textarea{min-height:90px;resize:vertical;}
+  .radio-row{display:flex;flex-wrap:wrap;gap:10px;}
+  .radio-opt{
+    flex:1 1 auto;border:1px solid var(--line);border-radius:10px;padding:12px 14px;
+    font-size:14px;cursor:pointer;background:#fff;text-align:center;line-height:1.6;
+  }
+  .radio-opt input{margin-right:6px;accent-color:var(--point);}
+  .check{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border-radius:10px;padding:14px;font-size:14px;line-height:1.7;}
+  .check input{margin-top:5px;flex:none;width:18px;height:18px;accent-color:var(--point);}
+  .submit{
+    width:100%;background:var(--point);color:#fff;border:none;padding:17px;border-radius:12px;font-size:17px;
+    font-weight:700;font-family:"Zen Old Mincho",serif;cursor:pointer;margin-top:8px;transition:opacity .2s;
+  }
+  .submit:hover{opacity:.9;}
+  .submit:disabled{opacity:.5;cursor:not-allowed;}
+  .form-note{font-size:13px;color:var(--sub);margin-top:14px;text-align:center;line-height:1.8;}
+
+  #thanks,#payRedirect{display:none;text-align:center;padding:30px 10px;}
+  #thanks .mincho,#payRedirect .mincho{font-size:20px;color:var(--point);margin-bottom:14px;}
+
+  .closing{
+    position:relative;text-align:center;padding:70px 20px;
+    background-image:url("img/tour-hall.jpg");background-size:cover;background-position:center 38%;
+  }
+  .closing::before{content:"";position:absolute;inset:0;background:rgba(30,18,10,.72);}
+  .closing .wrap{position:relative;z-index:1;}
+  .closing .mincho{font-size:20px;line-height:1.9;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5);}
+  .closing .actions{margin-top:26px;display:flex;flex-direction:column;gap:10px;max-width:320px;margin-left:auto;margin-right:auto;}
+  .closing .actions a{
+    display:block;padding:14px;border-radius:10px;font-size:14px;font-weight:700;text-decoration:none;
+    border:1px solid rgba(255,255,255,.5);color:#fff;
+  }
+  .closing .actions a.primary{background:var(--point);color:#fff;border-color:var(--point);}
+
+  footer{background:var(--ink);color:#e9ddcd;text-align:center;padding:28px 20px;font-size:12px;line-height:1.9;}
+  footer a{color:#f7c9b3;text-decoration:underline;}
+  #fallback{display:none;text-align:center;padding:30px 10px;}
+  #fallback .mincho{font-family:"Zen Old Mincho",serif;font-size:19px;color:var(--point);margin-bottom:14px;}
+  .fallback-btn{
+    display:block;background:var(--point);color:#fff;text-decoration:none;
+    padding:16px;border-radius:12px;font-size:16px;font-weight:700;
+    font-family:"Zen Old Mincho",serif;margin:20px auto;max-width:320px;
+  }
+  .next-steps{list-style:none;text-align:left;margin:20px auto 0;max-width:460px;counter-reset:ns;}
+  .next-steps li{padding:14px 0 14px 34px;position:relative;font-size:14.5px;line-height:1.85;border-bottom:1px dashed var(--line);}
+  .next-steps li:last-child{border-bottom:none;}
+  .next-steps li::before{
+    content:counter(ns);counter-increment:ns;position:absolute;left:0;top:14px;
+    width:24px;height:24px;border-radius:50%;background:var(--point);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;
+  }
+  .gift{background:var(--ink);color:#f3e9dc;border-radius:14px;padding:26px 22px;}
+  .gift .badge{display:inline-block;background:var(--point);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:12px;}
+  .gift h3{font-size:20px;line-height:1.6;color:#fff;margin-bottom:12px;}
+  .gift .future li{border-bottom-color:rgba(255,255,255,.18);}
+  .gift .future li .when{color:#ffd7a6;width:96px;}
+  /* 上部に固定する締切カウントダウン（12/27 23:59 JSTまで） */
+  #countdown{position:fixed;top:0;left:0;right:0;z-index:9999;background:var(--point);color:#fff;
+    padding:9px 14px;text-align:center;font-size:13.5px;line-height:1.5;box-shadow:0 2px 10px rgba(0,0,0,.25);display:none;}
+  #countdown b{font-family:"Zen Old Mincho",serif;font-size:17px;color:#fff;margin:0 2px;}
+  #countdown .lbl{font-size:12px;color:#ffe6d8;display:block;}
+  body.has-countdown{padding-top:52px;}
+  @media(max-width:480px){ #countdown{font-size:12.5px;padding:8px 10px;} #countdown b{font-size:15px;} body.has-countdown{padding-top:50px;} }
+</style>
+<script>
+/* ── 公開期間ゲート（日本時間）
+   〜12/27(日)23:59：受付 ／ 12/28(月)0:00〜：終了画面だけ（2026-12-15 年末キャンペーン用に複製・締切は台帳A1の「12/27(日)23:59 日本時間」）
+   確認用：?preview=close */
+window.IOB_PHASE = (function(){
+  var ph = (Date.now() >= Date.UTC(2026, 11, 27, 15, 0, 0)) ? "close" : "sale"; // 12/28 00:00 JST
+  if (new URLSearchParams(location.search).get("preview") === "close") ph = "close";
+  document.documentElement.className += " phase-" + ph;
+  return ph;
+})();
+</script>
+<style>
+  .phase-close body > *:not(#closed):not(script){display:none !important;}
+  #closed{display:none;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:40px 20px;}
+  .phase-close #closed{display:flex;}
+</style>
+</head>
+<body>
+
+<!-- 上部固定：締切までのカウントダウン（sale期間だけ表示） -->
+<div id="countdown"><span class="lbl">お申し込みは</span><span id="cd-text">…</span></div>
+
+
+<!-- ============ 10/15 0:00〜：終了画面 ============ -->
+<main id="closed">
+  <div>
+    <img src="iob-logo-orange.png" alt="Institut für Organic Business" width="150" style="margin-bottom:26px;">
+    <p style="font-size:18px;font-weight:700;margin-bottom:12px;">Daily Letters 2026-27 のお申し込みは締め切りました</p>
+    <p style="font-size:14px;line-height:1.9;">ご覧いただき、ありがとうございました。<br>2027年1月1日（金）に、みなさん一斉に配信が始まります。</p>
+    <p style="font-size:13px;line-height:1.9;margin-top:14px;color:var(--sub);">お問い合わせは school@iob.bio までお送りください。</p>
+  </div>
+</main>
+
+<!-- ============ ① FV：Daily Letters 単体 ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">オーガニック専門家コースを<br>受講してくださったみなさんへ</div>
+    <h1>学んだことを、<br>試験で終わらせない1年。</h1>
+    <div class="lead">毎日1通、手紙が届きます。<br>オーガニック専門家コースで学んだことを、忘れず、止めず、<br>自分の言葉で使えるようになるまで。<br>2027年1月1日（金）から、みなさん一斉に始まります。</div>
+    <img class="logo" src="iob-logo-orange.png" alt="Institut für Organic Business" width="170">
+  </div>
+  <div class="hero-cap">2026年 独ビオホテル・タナホフツアーにて受講生と</div>
+</header>
+
+<!-- ============ ② 主宰の願い ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-eyebrow">はじめに</div>
+    <h2 class="sec-title">私の願いは、2つだけです</h2>
+    <p>オーガニックを仕事にしたい人、暮らしに根づかせたい人と話していると、ほとんど同じ言葉を聞きます。</p>
+    <p>「やりたいことは、あるんです」</p>
+    <p>そのあとに、たいてい「でも」が続きます。でも時間がない。でも自信がない。でもまだ準備が足りない。</p>
+    <p>だから、私の願いはシンプルです。</p>
+    <div class="card">
+      <ul class="future">
+        <li><div class="when">ひとつ</div><div class="what">せっかく学んだことを、そこで止めないこと</div></li>
+        <li><div class="when">もうひとつ</div><div class="what">その挑戦を、一人で抱えないこと</div></li>
+      </ul>
+    </div>
+    <p>この2つのために、毎日届く手紙をつくりました。</p>
+
+    <div class="photo">
+      <img src="img/band_hokkaido2026.jpg" alt="2026年 北海道のオーガニック視察ツアーに集まった参加者" loading="lazy">
+      <div class="cap">2026年、北海道のオーガニック視察ツアー。広い畑を背に、約100名で。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ③ 否定：知識だけでは続かない・広がらない ============ -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-eyebrow">なぜ、止まってしまうのか</div>
+    <h2 class="sec-title">知識だけ増やしても、続かないし、広がらない</h2>
+    <p>私は長いあいだ、この「でも」は知識で埋まると思っていました。もっと学べば、自信がついて動けるようになる、と。</p>
+    <p>でもね、自分の中にもあるんですが、<span class="hl">たくさん学んだ人でも、止まってしまう時がある</span>。</p>
+    <p>やる気がないわけじゃないんです。夜、机に向かって、書きかけて、「もう少し調べてからにしよう」と閉じる。値段を決めかけて、「私なんかがこの金額でいいのかな」と手が止まる。<span class="hl">気づくと、また同じ場所にいる</span>。</p>
+    <p>そして、止まっても、誰にも気づかれません。誰も「どうしたの?」と聞いてこない。そのまま静かに、止まっていられてしまう。</p>
+
+    <h3 class="sec-title" style="margin-top:34px;">みなさんは、もう十分やってきました</h3>
+    <p>本を読んだ。講座を受けた。ノートに書き出した。アカウントをつくった。カレンダーに「やる日」を入れた。</p>
+    <p>どれも間違っていません。オーガニックの知識だって、ちゃんと積み上げてこられた。それでも、<span class="hl">途中で止まった。もう一度始めては、また止まった</span>。私も同じです。</p>
+
+    <div class="n-block" style="margin-top:26px;">
+      <div class="mark">止まる原因は、知識の量ではありません。<br>意志が弱いからでもありません。<br><br>一人だから、です。</div>
+      <div class="small">もう少し正確に言うと、<span class="em">一人で挑戦しようとしているから</span>、です。<br><br>一人で決めて、一人で不安になって、一人で「まあ来月でいいか」と先送りする。<br>このループに入ると、どんなに力のある人でも止まります。</div>
+    </div>
+
+    <p style="margin-top:22px;">反対に、<span class="hl">横に誰かいるだけで、拍子抜けするくらい進みます</span>。次の1ヶ月にやることを人の前で言うと、動きます。うまくいかなかった話を聞いてくれる人がいると、もう一度試せます。</p>
+    <p><span class="hl">足りていなかったのは情報じゃなくて、環境のほうでした。</span></p>
+
+    <div class="photo">
+      <img src="img/tour-hall.jpg" alt="ビオホテル・タナホフツアーに参加したみなさん" loading="lazy">
+      <div class="cap">2026年のビオホテル・タナホフツアー。ドイツまで来てくれた受講生のみなさんと。こういう時間があると、帰ったあとの一歩が変わります。</div>
+    </div>
+
+    <h3 class="sec-title" style="margin-top:34px;">そこで、毎日1通の手紙を用意しました</h3>
+    <p>止まらないために必要なのは、気合いではなく、毎日ちいさく戻ってこられる場所です。<span class="hl">開けば、今日の1通がある。</span>わからないことがあれば、聞ける仲間がいる。それが Daily Letters です。</p>
+  </div>
+</section>
+
+<!-- ============ ④-1 まずは自分のペースで（Daily Letters） ============ -->
+<section>
+  <div class="wrap">
+    <div class="forwho-band">まずは自分のペースで、学びを深めたい方へ</div>
+    <h2 class="sec-title">毎日1通、手紙が届きます</h2>
+    <p>やりたいことはあるけれど、いまは事業として動かしていない。あるいは、途中で止まったままになっている。そういう方には、<span class="hl">毎日1通のメールレッスン（Daily Letters）</span>があります。</p>
+    <p>読むだけ、動画見るだけの日があっていいし、メールを開かない日があってもかまいません。<span class="hl">現在、法人様向けに300名近くに送付していますが、メールレッスンへの向き合い方は十人十色です。</span></p>
+    <p>2ヶ月に一度は、週ごとの問いに自分の言葉で答える「アウトプット月間」があり、月末には仲間の言葉を紹介し合う回もあります。一人で読んで終わりにはなりません。</p>
+    <p>わからないことは、メールレッスン参加者限定の専用グループ（BAND）で、いつでも聞けます。受講中は、専門家コースの動画もすべて見られます。<a href="#mail-detail" style="color:var(--point);font-weight:700;text-decoration:none;">→ 毎日届くものを見る</a></p>
+  </div>
+</section>
+
+<!-- ============ ⑥ 特典 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-eyebrow">お申し込み特典</div>
+    <h2 class="sec-title">専門家コースの動画が、受講中ずっと見放題になります</h2>
+    <div class="card">
+      <p style="margin-bottom:10px;"><b>メールレッスンを受けているあいだは、動画視聴ページに入れます</b></p>
+      <p style="margin-bottom:0;">視聴期限が切れてしまった方も、<span class="hl">受講中の12ヶ月間（2027年12月末まで）は、専門家コースの動画をすべて見られます</span>。何度でも、どの講座からでも。受けたあとに新しく追加した講座も、内容を新しくした回も、全部入っています。毎日届くメールと動画を合わせて使えるので、学び直しにもそのまま使えます。</p>
+    </div>
+    <p>「途中で止まったままだった」という方は、ここから始められます。</p>
+    <div class="card">
+      <p style="margin-bottom:10px;"><b>レムケなつことの個別コンサル相談会（60分）をプレゼント！</b></p>
+      <p style="margin-bottom:10px;">2027年1月1日（金）から、365日間、毎日1通届くメールレッスンが始まります。<br>その開始を記念して、12月27日（日）23:59（日本時間）までにメールレッスンにお申し込みいただいた方全員に、個別コンサル相談会をプレゼントします。</p>
+      <p style="margin-bottom:10px;">あなたが2027年に挑戦したいことについて、私と二人で作戦会議をしましょう！</p>
+      <p style="margin-bottom:0;">2027年1月5日（火）〜3月31日（水）のあいだで、ご都合のよい日時をTimerex（予約ページ）からご自分で選んで、ご予約くださいね。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ⑦ 価格 ============ -->
+<section class="alt" id="plan">
+  <div class="wrap">
+    <div class="sec-eyebrow">受講料</div>
+    <h2 class="sec-title">Daily Letters 2026-27 のご案内</h2>
+    <div class="plans">
+      <div class="plan rec" id="plan-daily">
+        <div class="head">
+          <span class="name">Daily Letters</span>
+          <span class="tag">2027年1月1日（金）スタート</span>
+        </div>
+        <div class="body">
+          <div class="forwho">「今は学びを深めたい。自分のペースで続けたい」という方へ</div>
+          <div class="desc">毎日1通、手紙が届きます。読むだけ、動画見るだけの日があっていいし、メールを開かない日があってもかまいません。2ヶ月に一度アウトプット月間があり、月末には声を紹介し合う回もあるので、一人で読んで終わりにはなりません。<a href="#mail-detail" style="color:var(--point);font-weight:700;text-decoration:none;">→ 毎日届くものを見る</a></div>
+          <ul>
+            <li><b>メールレッスン365日</b></li>
+            <li>アウトプット月間（隔月・週ごとの問い）</li>
+            <li><b>質問し放題</b>｜メールレッスン参加者限定の専用グループで、オーガニックのことも、ビジネスのことも、どんなことでも聞けます</li>
+            <li>共同学習会（Startup Circle）に年1〜2回ご招待</li>
+            <li><b>専門家コースの動画が見放題</b>｜受講中の12ヶ月間（2027年12月末まで）</li>
+          </ul>
+          <div class="price">
+            <div class="eur">€280<span class="yen">（約48,800円）</span><span class="per">／年（12ヶ月）</span></div>
+            <div class="monthly">月あたり約€23<span class="yen">（約4,000円）</span>・3回払いOK</div>
+            <div class="monthly-note">※年額を12で割った目安です</div>
+            <div class="monthly-note">12月16日の為替です。為替変動によって円の価格が異なる場合があります。</div>
+          </div>
+          <div class="resid-price" style="margin-top:12px;font-size:14px;line-height:1.9;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;">
+            <div><b>日本在住</b>：€280<span class="yen">（約48,800円）</span>（消費税10%込み）</div>
+            <div><b>欧州在住</b>：€302.91<span class="yen">（約52,800円）</span>（付加価値税19%込み）／3回払い €101<span class="yen">（約17,600円）</span>×3</div>
+          </div>
+          <div class="monitor-note">
+        <div class="monitor-title">今回は、モニター価格でのご案内です</div>
+        <p>今回は、参加するみなさんと一緒につくり上げていく形で、この価格でご案内しています。</p>
+        <p>次回の開催は、まだ決まっていません。<br>今回で終了する可能性もあります。</p>
+        <p>また、次回開催する場合も、今回と同じ価格でご案内できる保証はありません。</p>
+      </div>
+          <div class="start">2027年1月1日（金）配信開始 〜 2027年12月</div>
+        </div>
+      </div>
+    </div>
+    <p style="font-size:13px;color:var(--sub);margin-top:16px;"><b>初年度は1年分（12ヶ月）でのお申し込みのみ、2年目からは1ヶ月単位でも申し込めます。</b></p>
+    <div style="margin-top:16px;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:13.5px;line-height:1.85;color:var(--ink);">
+      オーガニック専門家コースⅠ・Ⅱ・Ⅲを受講された方が対象です。
+    </div>
+  </div>
+</section>
+
+<!-- ============ 詳細ゾーン ============ -->
+<section class="alt" id="mail-detail">
+  <div class="wrap">
+    <div class="detail-divider"><span>▼ ここから、中身を詳しくご紹介します</span></div>
+    <div class="sec-eyebrow">メールレッスンの中身</div>
+    <h2 class="sec-title">365日、何が届くか</h2>
+    <p>毎日届く1通の中身を、詳しくご紹介します。</p>
+
+    <div class="card">
+      <p style="margin-bottom:14px;"><b>毎日届くもの</b><br>テキストと、専門家コースの動画。1本あたり1分から15分ほどで、通勤や家事のすきま時間で見られる長さです。</p>
+      <p style="margin-bottom:0;"><b>週のリズム</b><br>メインの講座動画は月曜から土曜に1本ずつ。日曜は補足の回で、ドイツ視点の話や、現場で使える言い回し、よくある質問をお届けします。短い動画はまとめて、長い講座は何日かに分けて届くので、1通あたりの重さが揃います。</p>
+    </div>
+
+    <h3 class="sec-title" style="margin-top:34px;">はじめの3日で、1年の地図をお渡しします</h3>
+    <div class="card">
+      <ul class="future">
+        <li><div class="when">1日目</div><div class="what">開講のごあいさつと、ドイツからのメッセージ動画</div></li>
+        <li><div class="when">2日目</div><div class="what">私がなぜこれをやっているのか。志の回</div></li>
+        <li><div class="when">3日目</div><div class="what"><span class="hl">365日の全体地図（保存版）</span>。試験も、課題も、学ぶ分野も、最初に全部お見せします</div></li>
+      </ul>
+    </div>
+    <p>「この1年で、いつ何があるのか」が最初にわかっていると、走り方を決められます。だから地図を、いちばん先に渡します。</p>
+
+    <h3 class="sec-title" style="margin-top:34px;">テーマは、月ごとに進みます</h3>
+    <div class="card">
+      <ul class="future">
+        <li><div class="when">1ヶ月目</div><div class="what">そもそも論の基礎（有機農業の原理／製品はどう作られるか・前半）</div></li>
+        <li><div class="when">2ヶ月目</div><div class="what">からだと環境（有害化学物質／世界商品）</div></li>
+        <li><div class="when">3ヶ月目</div><div class="what">専門家の軸（オーガニックコスメの基礎／製品はどう作られるか・後半）</div></li>
+        <li><div class="when">4ヶ月目</div><div class="what">認証と栄養素</div></li>
+        <li><div class="when">5ヶ月目</div><div class="what">環境・SDGs・エシカルな生産と消費</div></li>
+        <li><div class="when">6ヶ月目</div><div class="what">総仕上げ（遺伝子組み換え・ゲノム編集／市場トレンド／世界の統計／学校給食ムーブメント）</div></li>
+      </ul>
+    </div>
+    <p>およそ半年で、全21講座をひと回りします。そのあと試験期間をはさんで、2クール目に入ります。<span class="hl">1年で二度、同じ地図の上を歩きます</span>。一度目で流した話が、二度目で急に自分の仕事とつながる。そういうことが起きます。</p>
+    <p>講座の資料PDFも付きます。いま学んでいる範囲の資料が、その期間は毎日メールの末尾に置いてあるので、あとから探さなくて済みます。</p>
+
+    <h3 class="sec-title" style="margin-top:34px;">読むだけで終わらせない、2つの仕組み</h3>
+
+    <div class="step">
+      <div class="num">1</div>
+      <div class="body"><b>アウトプット月間（隔月）</b><span>2ヶ月に一度、アウトプット月間がやってきます。その月は、週ごとに問いがひとつ出ます。自分の答えを専用グループ（BAND）に書き込んで、ほかの人の答えも読む。私が「これは仲間にも届けたい」と思ったものは、メールやBANDで紹介させてもらいます。インプットの月と、アウトプットの月が、交互にくる設計です。</span></div>
+    </div>
+    <div class="step">
+      <div class="num">2</div>
+      <div class="body"><b>月末のフィードバックと、声の紹介</b><span>月末に、その月の感想や困っていることを送ってもらいます。そして<span class="hl">その2日後に、集まった声を紹介する回</span>があります。出して終わりではなく、必ず返ってくる。この往復があるから、次の月も続きます。</span></div>
+    </div>
+
+    <div class="card" style="margin-top:22px;border-color:var(--point);">
+      <p style="margin-bottom:8px;"><b>メールレッスン参加者限定｜質問し放題（専用グループ BAND）</b></p>
+      <p style="margin-bottom:0;">専用のグループの中で、オーガニックのことも、ビジネスのことも、<span class="hl">どんなことでも聞いていただけます</span>。メールを読んでいて出てきた疑問も、仕事で詰まったことも、そのまま持ってきてください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ⑨ 退会は自由・お支払い ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-eyebrow">安心して選んでいただくために</div>
+    <h2 class="sec-title">合わなければ、やめられます</h2>
+    <p>1年つきあってもらえたら、もちろん嬉しいです。というのも、<span class="hl">数ヶ月で中長期の結果を出すのは、正直かなり難しい</span>からです。</p>
+    <p>どんな挑戦も、結果が出るところまで続けられるかどうかで決まります。そのためには、続けるための土台が要ります。習慣。気持ちが落ちたときに戻してくれるもの。今の時代に合ったやり方。仲間。そして、チャンス。どれも、すぐに手に入るものではありません。だから、1年という単位にしました。</p>
+    <p>ただ、生活も、仕事の状況も変わります。合わないと思ったら、次の年に続けなくてかまいません。やめた理由の説明も要りません。</p>
+    <div class="callout"><b>初年度は、1年分（12ヶ月）でのお申し込みのみです。</b><br>2年目からは、1ヶ月単位でのお申し込みもできるようになります。</div>
+    <p>ひとつだけ先にお伝えしておくと、<span class="hl">お支払いいただいた分の返金は行っていません</span>。この点だけ、申し込む前にご確認ください。</p>
+
+    <h3 class="sec-title" style="margin-top:34px;">決済方法</h3>
+    <table class="pay-table">
+      <tr><th>銀行振込（日本・ドイツ）</th><td>一括のみ</td></tr>
+      <tr><th>Stripe／PayPal</th><td>一括／3回分割（手数料なし・端数は切り上げ）</td></tr>
+    </table>
+    <p style="font-size:12px;color:var(--sub);margin-top:6px;line-height:1.7;">※3回分割は、金額が3で割り切れないため、1回あたりを1ユーロ単位に切り上げています（€94<span class="yen">（約16,400円）</span>×3回＝€282<span class="yen">（約49,100円）</span>）。</p>
+    <p class="callout" style="margin-top:18px;">Stripe・PayPalをお選びの方は、フォームを送信すると、そのままお支払いのページに移動します。<br><b>お支払いの完了をもって、お申し込みが確定します。</b><br>銀行振込の方は、自動返信メールにてご案内します（お支払いは、お申し込みから3日以内にお願いします）。</p>
+
+    <div class="deadline">
+      <div class="d" id="deadlineDate">受付は 2026年12月27日（日）23:59 まで</div>
+      <div class="s" id="deadlineNote">日本時間・2027年1月1日（金）配信開始</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ⑩ FAQ ============ -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-eyebrow">よくある質問</div>
+    <h2 class="sec-title">お申し込み前に</h2>
+
+    <div class="faq">
+      <div class="q"><span class="qm">Q</span><span>途中で止まったままです。今さら戻れますか?</span></div>
+      <div class="a">戻れます。というより、途中で止まっている人のほうが多いです。仕事やプライベートが忙しくなった、体調を崩した、家のことがあった。全部、よくあることです。<span class="hl">戻ってくるのに理由の説明は要りません</span>。</div>
+    </div>
+
+    <div class="faq">
+      <div class="q"><span class="qm">Q</span><span>毎日メールを読む時間がありません。</span></div>
+      <div class="a">動画は1本1分から15分ほどなので、すきま時間でも見られます。読むだけ、動画見るだけの日があっていいし、メールを開かない日があってもかまいません。法人様向けに300名近くへ送っていますが、向き合い方は十人十色です。大事なのは、2ヶ月に一度のアウトプット月間のほうです。週にひとつの問いに、自分の言葉で答える。それだけで手が動きます。</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ ⑫ CTA：申込フォーム ============ -->
+<section class="form-sec">
+  <div class="wrap">
+    <div class="sec-eyebrow">お申し込み</div>
+    <h2 class="sec-title">申込フォーム</h2>
+
+    <div class="deadline">
+      <div class="d">受付は 2026年12月27日（日）23:59 まで</div>
+      <div class="s">日本時間・2027年1月1日（金）配信開始</div>
+    </div>
+
+    <p class="monitor-line">今回はモニター価格でのご案内です。<br>次回の開催や、次回も同じ価格になることは決まっていません。内容をご確認のうえ、今の自分に必要かどうかでお申し込みください。</p>
+    <form id="applyForm">
+      <div class="field">
+        <label>お名前<span class="req">必須</span></label>
+        <input type="text" name="name" placeholder="例：山田 花子" required>
+      </div>
+      <div class="field">
+        <label>メールアドレス<span class="req">必須</span></label>
+        <input type="email" name="email" placeholder="example@mail.com" required>
+      </div>
+      <div class="field">
+        <label>お申し込み内容</label>
+        <div style="background:var(--white);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px;">Daily Letters 2026-27（€280<span class="yen">（約48,800円）</span>／年）</div>
+      </div>
+      <div class="field">
+        <label>お住まい<span class="req">必須</span></label>
+        <div class="radio-row">
+          <label class="radio-opt"><input type="radio" name="residence" value="日本在住" required checked>日本</label>
+          <label class="radio-opt"><input type="radio" name="residence" value="欧州在住">欧州（EU）</label>
+        </div>
+        <p id="euWait" style="display:none;margin-top:10px;font-size:14px;font-weight:700;color:var(--point);">お申し込みはもう少しお待ちください。<br><span style="font-weight:400;color:var(--ink);">10月12日（月）欧州時間の午後より開始します。<br>ご連絡は school@iob.bio まで。</span></p>
+          </div>
+      <div class="field">
+        <label>ご希望の決済方法<span class="req">必須</span></label>
+        <div class="radio-row">
+          <label class="radio-opt"><input type="radio" name="payment" value="銀行振込（日本）" required>銀行振込<br>（日本）</label>
+          <label class="radio-opt"><input type="radio" name="payment" value="銀行振込（ドイツ）">銀行振込<br>（ドイツ）</label>
+          <label class="radio-opt"><input type="radio" name="payment" value="Stripe（クレジットカード）">Stripe<br>（カード）</label>
+          <label class="radio-opt"><input type="radio" name="payment" value="PayPal">PayPal</label>
+        </div>
+      </div>
+      <div class="field">
+        <label>お支払い回数<span class="opt">任意・Stripe / PayPal の場合のみ選べます</span></label>
+        <div class="radio-row">
+          <label class="radio-opt"><input type="radio" name="installment" value="一括" checked>一括</label>
+          <label class="radio-opt"><input type="radio" name="installment" value="3回分割（手数料なし）">3回分割<br><span style="font-size:11.5px;color:var(--sub);">手数料なし</span></label>
+        </div>
+        <p style="font-size:12px;color:var(--sub);margin-top:8px;line-height:1.7;">※3回分割は手数料をいただきませんが、3で割り切れないため1回あたりを切り上げています（€94<span class="yen">（約16,400円）</span>×3回）。</p>
+      </div>
+      <div class="field">
+        <label>受講後の感想の掲載<span class="opt">任意・のちほど改めて伺います</span></label>
+        <select name="monitorName">
+          <option value="未定・あとで伺う">まだ決めていない（あとで伺います）</option>
+          <option value="フルネーム">フルネームで掲載してよい</option>
+          <option value="イニシャル">イニシャルで掲載してほしい</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>ご紹介者<span class="opt">任意</span></label>
+        <input type="text" name="referrer" placeholder="この場所を教えてくれた方がいれば、お名前を">
+      </div>
+      <div class="field">
+        <label>ご質問・ご連絡事項</label>
+        <textarea name="message" placeholder="気になること、ご相談など、なんでもどうぞ。"></textarea>
+      </div>
+
+      <div class="field">
+        <div class="check">
+          <input type="checkbox" id="agree" required>
+          <label for="agree" style="font-weight:400;margin:0;">
+            上記の内容・返金に関する記載、ならびに<a href="terms.html" target="_blank" rel="noopener" style="color:var(--point);font-weight:700;">受講規約</a>・<a href="privacy.html" style="color:var(--point);font-weight:700;">プライバシーポリシー</a>・<a href="tokushoho.html" style="color:var(--point);font-weight:700;">特定商取引法に基づく表記</a>を確認し、同意のうえお申し込みします。
+          </label>
+        </div>
+      </div>
+
+      <button type="submit" class="submit" id="submitBtn">この内容で申し込む</button>
+      <div class="form-note">送信後、そのままお支払いのページ（Stripe・PayPal）に移動します。<br>お支払いの完了をもって、お申し込みが確定します。<br>銀行振込の方は、自動返信メールにてご案内します。</div>
+    </form>
+
+    <div id="payRedirect">
+      <div class="mincho">お申し込みを受け付けました。</div>
+      <p>お支払いのページに移動します。<br><b>お支払いの完了をもって、お申し込みが確定します。</b></p>
+      <p style="margin-top:18px;"><a id="payLink" class="fallback-btn" href="#">移動しない場合は、こちらを押してください</a></p>
+      <p style="font-size:13px;margin-top:14px;">お支払いのご案内は、自動返信メールでもお送りします。</p>
+    </div>
+
+    <div id="thanks">
+      <div class="mincho">お申し込みありがとうございます。</div>
+      <p>お支払いのご案内を、ご登録のメールアドレス宛にお送りします。<br><b>お振り込みの確認をもって、お申し込みが確定します。</b><br>お急ぎの方は school@iob.bio までご連絡ください。</p>
+
+      <p style="margin-top:24px;font-weight:700;">始まるまでに、やっておいてほしいことが3つあります。</p>
+      <ul class="next-steps">
+        <li><b>自動返信メールを開いて、お支払いを済ませてください。</b>迷惑メールに入ることがあるので、届いていなければ school@iob.bio までご連絡ください。</li>
+        <li><b>やってみたいことを、ひとつだけメモしておいてください。</b>まとまっていなくてかまいません。始まったら最初に、それを使います。</li>
+        <li><b>まわりに、同じところで止まっている人はいませんか。</b>もしいたら、このページを教えてあげてください。一人で抱えている人ほど、自分では探しに来られません。<br>
+        <span style="font-size:13px;color:var(--sub);">https://iobschool.github.io/iob-daily-letters-2026/</span></li>
+      </ul>
+
+      <p style="margin-top:22px;">2027年1月1日（金）に、一緒に始めましょう。</p>
+    </div>
+
+    <div id="fallback">
+      <div class="mincho">恐れ入ります。あと一手間だけお願いします。</div>
+      <p>ただいまフォームの自動送信が使えない状態です。<br>
+      下のボタンを押すと、入力いただいた内容が入ったメールが開きます。<br>
+      そのまま送信していただければ、確実にお申し込みを受け付けます。</p>
+      <a id="fallbackMail" class="fallback-btn" href="#">メールでお申し込みを送る</a>
+      <p style="font-size:13px;">うまく開かない場合は、<br>お手数ですが <b>school@iob.bio</b> 宛に<br>お名前と「Daily Letters 申込」とお送りください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ⑪ 最後の一言 ============ -->
+<div class="closing">
+  <div class="wrap">
+    <p class="mincho">学んだことは、使ってはじめて、<br>自分の言葉になります。<br><br>毎朝の1通から、<br>2027年1月1日（金）に、一緒に始めましょう。</p>
+    <div class="actions">
+      <a class="primary" href="#applyForm">申し込みフォームへ</a>
+      <a href="#mail-detail">毎日届くものを、もう一度見る</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Institut für Organic Business GmbH<br>
+  お問い合わせ：school@iob.bio<br><br>
+  <a href="terms.html" target="_blank" rel="noopener">受講規約</a>　｜
+  <a href="privacy.html">プライバシーポリシー</a>　｜
+  <a href="tokushoho.html">特定商取引法に基づく表記</a><br><br>
+  Copyright ©2026 Institut für Organic Business GmbH. All Rights Reserved.
+</footer>
+
+<script>
+  // ── 受付期限：2026年12月27日(日)23:59（JST）。🚨締切を動かすときは、上の公開ゲート・受付表示2ヶ所・カウントダウンを揃えること ──
+
+  // 申込先GAS（スプレッドシート「8月既存生販売_申込管理」に紐づくウェブアプリ。DL単体は type:"DL単体" で送る）
+  // 🚨コードを直したら「デプロイを管理 → 編集 → バージョン：新バージョン」で再デプロイすること。
+  //   新バージョンを選ばないと、直したはずのコードが本番に反映されない。
+  const GAS_URL = "https://script.google.com/macros/s/AKfycbzebRdA-kdzFIXAmkNGMDx-Hp20vm1jvcTn2J2KwFd-mrbvoRmf8Bxm6-NI8ZOM1hY0oA/exec";
+
+  // ── 追従CTA：ファーストビューを過ぎたら出す／フォームに来たら引っ込める ──
+  (function(){
+    var bar = document.getElementById('stickyCta');
+    var formSec = document.getElementById('applyForm');
+    if(!bar || !formSec) return;
+    document.body.classList.add('has-sticky');
+    function update(){
+      var past = window.scrollY > window.innerHeight * 0.9;
+      var atForm = formSec.getBoundingClientRect().top < window.innerHeight;
+      bar.classList.toggle('on', past && !atForm);
+    }
+    window.addEventListener('scroll', update, {passive:true});
+    window.addEventListener('resize', update);
+    update();
+  })();
+
+  // ── プランのボタンから来たら、そのプランを選んだ状態でフォームへ ──
+  document.querySelectorAll('.cta-btn[data-plan]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var want = a.getAttribute('data-plan');
+      document.querySelectorAll('input[name=plan]').forEach(function(r){
+        if(r.value === want) r.checked = true;
+      });
+    });
+  });
+
+  const form = document.getElementById('applyForm');
+  const btn = document.getElementById('submitBtn');
+  // ── 欧州在住：決済リンクの準備ができるまで送信させない（日本価格のリンクが自動返信される事故を防ぐ）──
+  var EU_OPEN = true; // 欧州在住の決済リンク4本を本番GAS v30 に反映済み（2026-10-12）
+  function syncResidence(){
+    var r = (form.querySelector('input[name=residence]:checked') || {}).value;
+    var wait = (r === "欧州在住") && !EU_OPEN;
+    document.getElementById('euWait').style.display = wait ? "block" : "none";
+    btn.disabled = wait;
+  }
+  form.querySelectorAll('input[name=residence]').forEach(function(x){ x.addEventListener('change', syncResidence); });
+  // 銀行振込は一括のみ。3回分割はStripe・PayPalだけ
+  function syncInstallment(){
+    var p = (form.querySelector('input[name=payment]:checked') || {}).value || "";
+    var bank = p.indexOf("銀行振込") === 0;
+    var three = form.querySelector('input[name=installment][value^="3回分割"]');
+    if(bank){ form.querySelector('input[name=installment][value="一括"]').checked = true; }
+    three.disabled = bank;
+    three.closest('label').style.opacity = bank ? ".4" : "";
+  }
+  form.querySelectorAll('input[name=payment]').forEach(function(x){ x.addEventListener('change', syncInstallment); });
+  syncInstallment();
+
+    // ── 申込を送ったら、Stripe／PayPal はそのままお支払いのページへ移動する（2026-10-13 本人ルール）──
+  var PAY_LINKS = {
+    "日本在住": {
+      STRIPE: { "一括": "https://buy.stripe.com/28E3cw4Mr0sc5hT1An1kA0I", "3回分割": "https://buy.stripe.com/eVq9AU6Uz8YI25Hen91kA0R" },
+      PAYPAL: { "一括": "https://www.paypal.com/ncp/payment/8NVTHQBZ5AN9E", "3回分割": "https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-0LB86729FS491724NNKWRT4Y" }
+    },
+    "欧州在住": {
+      STRIPE: { "一括": "https://buy.stripe.com/28E9AUa6L5Mwh0B5QD1kA1e", "3回分割": "https://buy.stripe.com/28E8wQ0wb2Ak39L7YL1kA1f" },
+      PAYPAL: { "一括": "https://www.paypal.com/ncp/payment/JQSB2AU3KYKG6", "3回分割": "https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-0RH507715G805571CNLGJ3IY" }
+    }
+  };
+  function payLinkFor_(d){
+    var res = (String(d.residence || "").indexOf("欧州") !== -1) ? "欧州在住" : "日本在住";
+    var inst = (String(d.installment || "").indexOf("3回分割") !== -1) ? "3回分割" : "一括";
+    var t = PAY_LINKS[res]; if (!t) return "";
+    var k = (d.payment === "PayPal") ? t.PAYPAL : (d.payment === "Stripe（クレジットカード）" ? t.STRIPE : null);
+    return k ? (k[inst] || "") : "";
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var _r = (form.querySelector('input[name=residence]:checked') || {}).value;
+    if(_r === "欧州在住" && !EU_OPEN){ syncResidence(); return; }
+    if(!document.getElementById('agree').checked){ return; }
+    btn.disabled = true;
+    btn.textContent = "送信中…";
+
+    const data = {
+      name: form.name.value,
+      email: form.email.value,
+      type: "DL単体",
+      residence: (form.querySelector('input[name=residence]:checked') || {}).value || "日本在住",
+      plan: "Daily Letters（€280）",
+      payment: (form.querySelector('input[name=payment]:checked') || {}).value || "",
+      installment: (form.querySelector('input[name=installment]:checked') || {}).value || "",
+      monitorName: form.monitorName.value,
+      referrer: form.referrer.value,
+      src: (new URLSearchParams(location.search).get("src") || "").slice(0, 60),
+      message: ""
+    };
+    // DL単体ページからの申込は「ご質問・連絡事項」の先頭に印を入れる（GASがDL単体向けの自動返信に切り替える／あとからの再送でも判別できる）
+    data.message = "【DL単体ページ】" + (form.message.value ? "\n" + form.message.value : "");
+
+    // ── 保険：GAS_URLが未設定のときは「送信できたフリ」をせず、メール申込に切り替える ──
+    // no-cors のfetchはサーバーが404/405を返しても成功扱いになるため、
+    // URLが入っていない状態で完了画面を出すと申込が誰にも届かないまま消える。
+    function showFallback(){
+      var lines = [
+        "お名前：" + data.name,
+        "メールアドレス：" + data.email,
+        "ご希望のプラン：" + data.plan,
+        "ご希望の決済方法：" + data.payment,
+        "お支払い回数：" + data.installment,
+        "感想の掲載：" + data.monitorName,
+        "ご紹介者：" + (data.referrer || "（なし）"),
+        "ご質問・ご連絡事項：" + (data.message || "（なし）")
+      ].join("\n");
+      document.getElementById('fallbackMail').href =
+        "mailto:school@iob.bio"
+        + "?subject=" + encodeURIComponent("お申し込み（" + data.plan + "）" + data.name)
+        + "&body=" + encodeURIComponent("お申し込みします。\n\n" + lines + "\n");
+      form.style.display = "none";
+      var fb = document.getElementById('fallback');
+      fb.style.display = "block";
+      window.scrollTo({top: fb.offsetTop - 40, behavior:"smooth"});
+    }
+
+    if (!GAS_URL || GAS_URL.indexOf("PASTE_") === 0 || GAS_URL.indexOf("http") !== 0) {
+      showFallback();
+      return;
+    }
+
+    // GASは exec → googleusercontent へ302リダイレクトされ、POSTがGETに変換されることがある。
+    // そのため payload をURLエンコードで送り、GAS側は doPost / doGet の両方で受ける。
+    // Stripe・PayPal：保存の完了（GASの応答）を待たずに、すぐお支払いのページへ移動する（2026-10-13 本人指示「今すぐ」）。
+    // 申込データは keepalive 付きで送る＝ページを離れても送信は続く。
+    var _quick = payLinkFor_(data);
+    if (_quick) {
+      var _body = new URLSearchParams({ payload: JSON.stringify(data) });
+      var _sent = false;
+      try {
+        fetch(GAS_URL, {
+          method:"POST",
+          mode:"no-cors",
+          keepalive:true,
+          headers:{"Content-Type":"application/x-www-form-urlencoded;charset=utf-8"},
+          body: _body
+        });
+        _sent = true;
+      } catch(_e) {}
+      if (!_sent && navigator.sendBeacon) {
+        try { navigator.sendBeacon(GAS_URL, new Blob([_body.toString()], {type:"application/x-www-form-urlencoded;charset=utf-8"})); } catch(_e2) {}
+      }
+      form.style.display = "none";
+      var _pr0 = document.getElementById('payRedirect');
+      document.getElementById('payLink').href = _quick;
+      _pr0.style.display = "block";
+      window.scrollTo({top:_pr0.offsetTop-40, behavior:"smooth"});
+      setTimeout(function(){ window.location.href = _quick; }, 700);
+      return;
+    }
+
+    // 銀行振込：保存の完了を待って、ご案内の完了画面を出す
+    fetch(GAS_URL, {
+      method:"POST",
+      mode:"no-cors",
+      headers:{"Content-Type":"application/x-www-form-urlencoded;charset=utf-8"},
+      body: new URLSearchParams({ payload: JSON.stringify(data) })
+    }).then(function(){
+      form.style.display="none";
+      var _link = payLinkFor_(data);
+      if (_link) {
+        // Stripe・PayPal：申込完了画面を挟まず、そのままお支払いのページへ（2026-10-13 本人ルール）
+        var _pr = document.getElementById('payRedirect');
+        document.getElementById('payLink').href = _link;
+        _pr.style.display = "block";
+        window.scrollTo({top:_pr.offsetTop-40, behavior:"smooth"});
+        setTimeout(function(){ window.location.href = _link; }, 1200);
+        return;
+      }
+      document.getElementById('thanks').style.display="block";
+      window.scrollTo({top:document.getElementById('thanks').offsetTop-40, behavior:"smooth"});
+    }).catch(function(){
+      showFallback();
+    });
+  });
+
+</script>
+
+<script>
+/* 締切カウントダウン：2026年12月27日(日)23:59 JST まで。受付終了後・終了画面では出さない */
+(function(){
+  if (window.IOB_PHASE && window.IOB_PHASE !== "sale") return;
+  var END = Date.UTC(2026, 11, 27, 14, 59, 59); // 12/27 23:59:59 JST
+  var box = document.getElementById("countdown"), out = document.getElementById("cd-text");
+  if (!box || !out) return;
+  function tick(){
+    var left = END - Date.now();
+    if (left <= 0) { box.style.display = "none"; document.body.classList.remove("has-countdown"); return; }
+    var d = Math.floor(left/86400000), h = Math.floor(left/3600000)%24, m = Math.floor(left/60000)%60, sec = Math.floor(left/1000)%60;
+    out.innerHTML = (d > 0 ? "あと<b>" + d + "</b>日" : "") + "<b>" + h + "</b>時間<b>" + m + "</b>分<b>" + sec + "</b>秒";
+    setTimeout(tick, 1000);
+  }
+  box.style.display = "block";
+  document.body.classList.add("has-countdown");
+  tick();
+})();
+</script>
+</body>
+</html>
