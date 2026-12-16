@@ -822,6 +822,39 @@ window.IOB_PHASE = (function(){
     return k ? (k[inst] || "") : "";
   }
 
+  // ── 閲覧・ボタンの計測（個人の情報は送らない。自分の確認は ?src=me） ──
+  (function(){
+    var src = (new URLSearchParams(location.search).get("src") || "").slice(0, 60);
+    var vid = "";
+    try { vid = localStorage.getItem("dl_vid") || Math.random().toString(36).slice(2, 10); localStorage.setItem("dl_vid", vid); } catch(e) {}
+    var lastCta = "";
+    function track(ev){
+      try {
+        var ref = ""; try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch(e) {}
+        var d = { type: "LP計測", page: "dl-dec22", ev: ev, src: src, vid: vid, cta: lastCta, dev: (window.innerWidth < 768 ? "sp" : "pc"), ref: ref };
+        fetch(GAS_URL, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "application/x-www-form-urlencoded;charset=utf-8" }, body: new URLSearchParams({ payload: JSON.stringify(d) }) });
+      } catch(e) {}
+    }
+    track("view");
+    var secs = [].slice.call(document.querySelectorAll("header, section"));
+    document.addEventListener("click", function(e){
+      var a = e.target.closest ? e.target.closest("a") : null;
+      if (!a) return;
+      var where = a.closest("#stickyCta") ? "追従" : "段" + (secs.indexOf(a.closest("header, section")) + 1);
+      lastCta = where + " " + (a.getAttribute("href") || "").slice(0, 40);
+      track("cta");
+    });
+    var started = false;
+    form.addEventListener("focusin", function(){ if (!started) { started = true; track("form_start"); } });
+    form.addEventListener("submit", function(){ track("submit"); });
+    var s50 = false, s90 = false;
+    window.addEventListener("scroll", function(){
+      var r = (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight;
+      if (!s50 && r >= 0.5) { s50 = true; track("scroll50"); }
+      if (!s90 && r >= 0.9) { s90 = true; track("scroll90"); }
+    }, { passive: true });
+  })();
+
   form.addEventListener('submit', function(e){
     e.preventDefault();
     var _r = (form.querySelector('input[name=residence]:checked') || {}).value;
